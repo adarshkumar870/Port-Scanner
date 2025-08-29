@@ -1,2 +1,14 @@
 # Port-Scanner
-Purpose of a Port Scanner:  Network Security Assessment – Helps administrators detect open or vulnerable ports.  Vulnerability Analysis – Identifies services that might be exploited by attackers.  Troubleshooting – Ensures only necessary ports are open for legitimate use.  Penetration Testing – Used by ethical hackers to simulate attacks.
+How it Works:
+
+Sends probes (packets) to target ports.
+
+Waits for responses (e.g., SYN/ACK in TCP, or ICMP replies).
+
+Classifies port states:
+
+Open – Port is active and accepting connections.
+
+Closed – Port is accessible but no service is running.
+
+Filtered – Port is blocked by a firewall or security filter.
